@@ -1,0 +1,43 @@
+create database warehouse3;
+go
+use warehouse3;
+go
+create table customers(
+CustomerID int primary key,
+customer_name nchar(10),
+customer_adress nchar(20),
+other_details nchar(30)
+)
+create table dates(
+day_date datetime primary key,
+week_number int,
+month_number int,
+year_number int
+)
+create table product(
+product_code int primary key,
+product_name nchar (10),
+product_description nchar(10),
+other_product_details nchar(10)
+)
+create table geographic(
+geographic_area nchar(10) primary key,
+geographic_name nchar(10),
+country nchar(10),
+others nchar(30)
+)
+create table facts(
+fact_id int primary key,
+customer_id int,
+day_date datetime,
+geographic_area nchar(10),
+product_code int,
+fact_name nchar(10),
+fact_description nchar(10),
+fact_amount int,
+fact_count int,
+other_fact_details nchar(20)
+)
+create table isim(
+yankı_uslu nchar(10)
+)
